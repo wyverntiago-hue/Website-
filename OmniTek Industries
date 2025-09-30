@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniTek Industries</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      background: #000;
+      color: #fff;
+    }
+    header img {
+      height: 60px;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to right, #ff0000, #111);
+      color: #fff;
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+    .hero button {
+      padding: 15px 30px;
+      font-size: 16px;
+      background: #fff;
+      color: #000;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background: #ff0000;
+      color: #fff;
+    }
+    section {
+      padding: 60px 50px;
+      text-align: center;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .product-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="OmniTek Industries Logo">
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h1>Welcome to OmniTek Industries</h1>
+    <p>Innovating Magnetic Radial Motors for a Sustainable Future</p>
+    <button>Learn More</button>
+  </div>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>OmniTek Industries is a leader in advanced motor technology. We specialize in designing and manufacturing cutting-edge Magnetic Radial Motors that drive innovation and sustainability worldwide.</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product-card">
+        <h3>Magnetic Radial Motor</h3>
+        <p>Efficient, powerful, and eco-friendly motor technology designed for the future of energy and transport.</p>
+      </div>
+      <div class="product-card">
+        <h3>MRM Technology</h3>
+        <p>Our proprietary Magnetic Rotational Mechanism delivers unmatched performance and durability.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@omnitek.com | Phone: +27 123 456 789</p>
+  </section>
+
+  <footer>
+    <p>© 2025 OmniTek Industries. All Rights Reserved.</p>
+  </footer>
+</body>
+</html> 
